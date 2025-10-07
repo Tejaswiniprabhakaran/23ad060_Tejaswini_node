@@ -1,0 +1,35 @@
+:root{
+  --bg:#eaf4ff;
+  --card:#ffffff;
+  --muted:#6b7a90;
+  --accent:#2b6df6;
+  --accent-2:#4aa3ff;
+  --shadow:0 8px 24px rgba(20,40,80,0.08);
+  --radius:14px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:linear-gradient(180deg,var(--bg),#f7fbff 60%);display:flex;justify-content:center;padding:28px;color:#0f1724}
+.container{max-width:920px;width:100%}
+
+/* Header */
+.header{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+.menu a{font-weight:700;color:var(--accent);text-decoration:none;padding:8px 12px;border-radius:10px}
+.menu a:hover{background:rgba(43,109,246,0.06)}
+
+/* Card & layout */
+.card{background:var(--card);border-radius:12px;padding:16px;box-shadow:var(--shadow);margin-bottom:12px}
+.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+input,select,textarea{padding:10px;border-radius:10px;border:1px solid rgba(15,23,36,0.06);font-size:14px;outline:none}
+button{background:linear-gradient(180deg,var(--accent),var(--accent-2));color:white;border:none;padding:10px 14px;border-radius:10px;font-weight:800;cursor:pointer}
+button.secondary{background:white;color:var(--accent);border:1px solid rgba(43,109,246,0.12)}
+.small{color:var(--muted);font-size:13px}
+.rates-list{margin-top:8px}
+.rate-row{display:flex;justify-content:space-between;padding:8px;border-radius:8px;border:1px solid rgba(10,20,40,0.03);margin-bottom:8px;background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(250,254,255,0.95))}
+.rate-row .left{font-weight:700}
+.rate-row .right button{margin-left:8px;padding:6px 8px;border-radius:8px;border:none;cursor:pointer}
+.rate-row .right .del{background:#ff6b6b;color:white}
+.manage-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+@media (max-width:780px){.manage-grid{grid-template-columns:1fr}}

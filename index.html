@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Currency Converter (Local)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">CC</div>
+        <div>
+          <h1>Currency Converter</h1>
+        </div>
+      </div>
+      <nav class="menu">
+        <a href="#" onclick="document.getElementById('converter').scrollIntoView({behavior:'smooth'});return false">Convert</a>
+        <a href="#" onclick="document.getElementById('manage').scrollIntoView({behavior:'smooth'});return false">Manage Rates</a>
+      </nav>
+    </header>
+
+    <section id="converter" class="card">
+      <h2>Convert Currency</h2>
+      <div class="controls">
+        <input id="amount" type="number" placeholder="Amount" value="100" />
+        <select id="from"></select>
+        <button id="swapBtn" class="secondary">⇄</button>
+        <select id="to"></select>
+        <button id="convertBtn">Convert</button>
+      </div>
+      <div id="output" class="card small">Result will appear here</div>
+    </section>
+
+    <section id="manage" class="card">
+      <h2>Manage Rates (admin)</h2>
+      <div class="small">Rates are relative to <strong>USD</strong> (USD = 1).</div>
+
+      <div class="manage-grid">
+        <div>
+          <h3>Add / Update Rate</h3>
+          <input id="curCode" placeholder="Currency code (e.g., INR)" />
+          <input id="curRate" type="number" placeholder="Rate (e.g., 83.25)" />
+          <button id="saveRateBtn">Save Rate</button>
+        </div>
+
+        <div>
+          <h3>Existing Rates</h3>
+          <div id="ratesList" class="rates-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="small" style="margin-top:18px">Tip: Edit rates here to keep conversions accurate.</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
